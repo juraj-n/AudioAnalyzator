@@ -26,6 +26,13 @@ classdef AudioAnalyzer
             outFileName = [baseName, '_report.txt'];
             outFilePath = fullfile(outputDir, outFileName);
 
+            counter = 1;
+            while exist(outFilePath, 'file') == 2
+                outFileName = sprintf('%s_report_%d.txt', baseName, counter);
+                outFilePath = fullfile(outputDir, outFileName);
+                counter = counter + 1;
+            end
+
             fid = fopen(outFilePath, 'w');
             if fid == -1
                 error('Cannot create report file.');

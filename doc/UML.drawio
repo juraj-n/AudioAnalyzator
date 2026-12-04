@@ -1,0 +1,95 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="0EOU1nyUE4WlPLgesT1L">
+    <mxGraphModel dx="868" dy="522" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="AudioFile" vertex="1">
+          <mxGeometry height="160" width="160" x="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-2" parent="glU6DL6jW1aXdQ6uEZ01-1" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="# FilePath&lt;div&gt;# FileName&lt;/div&gt;&lt;div&gt;# SampleRate&lt;/div&gt;&lt;div&gt;# AudioData&lt;/div&gt;&lt;div&gt;# Duration&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-3" parent="glU6DL6jW1aXdQ6uEZ01-1" style="line;strokeWidth=1;fillColor=#ffe6cc;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-4" parent="glU6DL6jW1aXdQ6uEZ01-1" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ AudioFile(filePath)&lt;div&gt;+ getBasicInfo()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="160" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MonoAudio" vertex="1">
+          <mxGeometry height="140" width="160" x="120" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-6" parent="glU6DL6jW1aXdQ6uEZ01-5" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- MaxAmplitude&lt;div&gt;- MeanAmplitude&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-7" parent="glU6DL6jW1aXdQ6uEZ01-5" style="line;strokeWidth=1;fillColor=#ffe6cc;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-8" parent="glU6DL6jW1aXdQ6uEZ01-5" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ MonoAudio(filePath)&lt;div&gt;+ getAnalysisReport()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="160" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="StereoAudio" vertex="1">
+          <mxGeometry height="140" width="160" x="320" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-10" parent="glU6DL6jW1aXdQ6uEZ01-9" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- LeftMax&lt;div&gt;- RightMax&lt;br&gt;&lt;div&gt;- LeftMean&lt;/div&gt;&lt;/div&gt;&lt;div&gt;- RightMean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-11" parent="glU6DL6jW1aXdQ6uEZ01-9" style="line;strokeWidth=1;fillColor=#ffe6cc;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-12" parent="glU6DL6jW1aXdQ6uEZ01-9" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ StereoAudio(filePath)&lt;div&gt;+ getAnalysisReport()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="160" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-13" edge="1" parent="1" source="glU6DL6jW1aXdQ6uEZ01-5" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="glU6DL6jW1aXdQ6uEZ01-1" value="">
+          <mxGeometry relative="1" width="160" x="1" y="-108" as="geometry">
+            <mxPoint x="-4" y="2" as="offset" />
+            <Array as="points">
+              <mxPoint x="200" y="260" />
+              <mxPoint x="300" y="260" />
+            </Array>
+            <mxPoint x="300" y="220" as="sourcePoint" />
+            <mxPoint x="300" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-14" edge="1" parent="1" source="glU6DL6jW1aXdQ6uEZ01-9" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" width="160" x="1" y="-108" as="geometry">
+            <mxPoint x="-4" y="2" as="offset" />
+            <Array as="points">
+              <mxPoint x="400" y="260" />
+              <mxPoint x="300" y="260" />
+            </Array>
+            <mxPoint x="300" y="220" as="sourcePoint" />
+            <mxPoint x="300" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-15" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="AudioAnalyzer" vertex="1">
+          <mxGeometry height="100" width="250" x="420" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-17" parent="glU6DL6jW1aXdQ6uEZ01-15" style="line;strokeWidth=1;fillColor=#ffe6cc;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-18" parent="glU6DL6jW1aXdQ6uEZ01-15" style="text;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ loadAudioFile(~, filePath)&lt;div&gt;+ exportReport(~, exportObj, outputDir)&lt;/div&gt;&lt;div&gt;+ countPeaksAbove(~, audioObj, threshold)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="250" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-19" edge="1" parent="1" source="glU6DL6jW1aXdQ6uEZ01-18" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="glU6DL6jW1aXdQ6uEZ01-2" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="440" y="260" as="sourcePoint" />
+            <mxPoint x="600" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-20" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="AudioAnalyzerApp" vertex="1">
+          <mxGeometry height="34" width="160" x="465" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-22" parent="glU6DL6jW1aXdQ6uEZ01-20" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="glU6DL6jW1aXdQ6uEZ01-25" edge="1" parent="1" source="glU6DL6jW1aXdQ6uEZ01-20" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="glU6DL6jW1aXdQ6uEZ01-18" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="480" y="160" as="sourcePoint" />
+            <mxPoint x="440" y="161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
